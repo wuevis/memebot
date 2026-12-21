@@ -1,12 +1,3 @@
-23:57:50 INFO    Saldo insuficiente (0.0311 SOL).
-23:57:50 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
-23:57:50 INFO    Bot detenido. Posiciones abiertas: 0
-23:57:50 USD      Capital: $2.97 (empezo con $300, -99.0%) | efectivo $2.97 | en posiciones $0.00 | 0 abiertas | SOL=$95.38
-00:30:10 INFO    Modo: SIMULACIÓN | tamaño 0.323 SOL | máx 8 posiciones | pérdida diaria máx 0.647 SOL
-00:30:10 INFO    Saldo insuficiente (0.0311 SOL).
-00:30:10 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
-00:30:30 INFO    Saldo insuficiente (0.0311 SOL).
-00:30:30 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
 00:30:50 INFO    Saldo insuficiente (0.0311 SOL).
 00:30:50 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
 00:30:50 INFO    Bot detenido. Posiciones abiertas: 0
@@ -3998,3 +3989,12 @@
 07:30:10 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
 07:30:10 INFO    Bot detenido. Posiciones abiertas: 0
 07:30:10 USD      Capital: $1.84 (empezo con $300, -99.4%) | efectivo $1.84 | en posiciones $0.00 | 0 abiertas | SOL=$59.17
+17:03:45 INFO    Modo: SIMULACIÓN | tamaño 0.521 SOL | máx 8 posiciones | pérdida diaria máx 1.041 SOL
+17:03:45 INFO    Saldo insuficiente (0.0311 SOL).
+17:03:45 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
+17:04:05 INFO    Saldo insuficiente (0.0311 SOL).
+17:04:05 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
+17:04:25 INFO    Saldo insuficiente (0.0311 SOL).
+17:04:25 INFO    Posiciones: 0 | PnL hoy: +0.0000 SOL | PnL total: -2.6684 SOL | saldo simulado: 0.0311 SOL
+17:04:25 INFO    Bot detenido. Posiciones abiertas: 0
+17:04:26 USD      Capital: $1.79 (empezo con $300, -99.4%) | efectivo $1.79 | en posiciones $0.00 | 0 abiertas | SOL=$57.61
